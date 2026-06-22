@@ -71,4 +71,4 @@ tutorlink-demo/
 - **React** (functional components + hooks)
 - **Inline CSS** (no external stylesheets — all styling is done via JavaScript objects)
 - **Google Fonts** — Cormorant Garamond (headings) & DM Sans (body)
-- Pure client-side demo with in-memory data (no backend or persistence)
+- Pure client-side demo with in-memory data
