@@ -1,3 +1,10 @@
+
+## MARKING!!!- plain Demo: just download/clone and run in vs-code open in live-server for basic demo flow and demonstration.
+## Full Verion: -"*TutorLink_Full_version!!!*📁" - Note!!: more complicated setup suppabase api ect, but all is well documentted with own reame.
+
++
++
+
 # TutorLink — Rosebank College Tutor Management System
 
 A React-based web application for managing tutor applications, academic verification, session tracking, and pay management at Rosebank International University College.
